@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Yutong Song — Data analyst, ML engineer &amp; AI agent developer</title>
+  <meta name="description" content="Yutong Song’s portfolio of data analytics, machine learning and AI applications, including KnittingMate, a WeChat app with over 2,000 users.">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body id="top">
+<svg hidden xmlns="http://www.w3.org/2000/svg">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+  <symbol id="download" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M3 15v5h18v-5"/></symbol>
+  <symbol id="degree" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5zM6 11v6q6 5 12 0v-6M22 9v7"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+</svg>
+<header class="wrap">
+  <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="36" height="36">Yutong Song</a>
+  <nav aria-label="Main"><a href="#work">Work</a><a href="#experience">Timeline</a><a href="#about">About</a></nav>
+  <a href="#contact" class="pill dark">Get in touch <svg><use href="#arrow"/></svg></a>
+</header>
+<main>
+  <section class="wrap hero" aria-labelledby="name">
+    <div class="intro">
+      <span class="location"><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="2.75"/></svg>Melbourne, Australia</span>
+      <h1 id="name">Yutong Song<span>.</span></h1>
+      <p class="role">Data analyst, ML engineer<br>&amp; AI agent developer</p>
+      <p class="lead">I use data to improve products and build AI tools people use. My recommender saved a healthcare team 1–2 hours a day. My knitting app, KnittingMate, has reached over 2,000 users.</p>
+      <div class="actions">
+        <a class="pill primary" href="#work">View work <svg><use href="#down"/></svg></a>
+        <button class="pill" data-dialog="cvs">Download CV <svg><use href="#download"/></svg></button>
+      </div>
+    </div>
+    <div class="illustration">
+      <canvas id="knot" tabindex="0" role="img" aria-label="A three-dimensional knot of blue threads. Drag or use arrow keys to rotate it."></canvas>
+      <div class="hint"><svg viewBox="0 0 24 24"><path d="M8 9 4 12 1 8m3 4c0-3 3-6 9-6s10 3 10 6-4 6-10 6c-2 0-4-.3-5-1"/></svg>Drag to rotate</div>
+    </div>
+  </section>
+  <section class="wrap ruled" id="work">
+    <div class="section-header">
+      <h2>Selected work</h2>
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button aria-pressed="true" data-filter="all">All</button>
+        <button aria-pressed="false" data-filter="analytics">Analytics</button>
+        <button aria-pressed="false" data-filter="ml">Machine learning</button>
+        <button aria-pressed="false" data-filter="ai">AI apps</button>
+      </div>
+    </div>
+    <div class="gallery">
+      <article data-topics="ai analytics">
+        <div class="cover knitting" aria-hidden="true">
+          <canvas id="yarn"></canvas>
+          <div class="phone">
+            <div class="status">9:41<i></i> ▴ ▰</div>
+            <div class="phone-title">KnittingMate <span>•••  ◉</span></div>
+            <div class="chart" id="stitches"></div>
+            <div class="pattern">Heart motif<span>♡</span></div>
+            <div class="row">Row 12 of 18 <b>−　 +</b></div>
+          </div>
+        </div>
+        <h3><button data-dialog="knitting">KnittingMate <svg><use href="#arrow"/></svg></button></h3>
+        <p>A WeChat Mini Program that helps 2,000+ knitters follow patterns and save answers as notes.</p>
+        <a class="project-link" href="https://www.knittingmate.com/" target="_blank" rel="noopener noreferrer">Visit KnittingMate <svg><use href="#arrow"/></svg></a>
+      </article>
+      <article data-topics="ml">
+        <div class="cover signal" aria-hidden="true"><canvas id="waves"></canvas></div>
+        <h3><button data-dialog="drone">Drone signal classification <svg><use href="#arrow"/></svg></button></h3>
+        <p>My Monash master’s thesis on classifying drone radio signals with 83.7% fewer model parameters.</p>
+        <a class="project-link" href="papers/Drone-RF-Classification.pdf" target="_blank" rel="noopener noreferrer">Read paper · PDF <svg><use href="#arrow"/></svg></a>
+      </article>
+      <article data-topics="analytics ml">
+        <div class="cover health" aria-hidden="true">
+          <canvas id="network"></canvas>
+        </div>
+        <h3><button data-dialog="doctor">Article recommendations <svg><use href="#arrow"/></svg></button></h3>
+        <p>A system that matches doctors with training articles, saving the business team 1–2 hours a day.</p>
+        <span class="project-link" aria-hidden="true">Read case study <svg><use href="#arrow"/></svg></span>
+      </article>
+    </div>
+    <div class="print-line"><span>Yutong Song　/　Portfolio</span><a href="mailto:annndysong@gmail.com">annndysong@gmail.com</a></div>
+  </section>
+  <section class="wrap ruled" id="experience">
+    <div class="print-line"><span>Yutong Song　/　Portfolio</span><a href="mailto:annndysong@gmail.com">annndysong@gmail.com</a></div>
+    <div class="section-header">
+      <h2>My timeline</h2>
+      <button id="toggle-history" aria-controls="history">Expand roles</button>
+    </div>
+    <div class="timeline" id="history">
+      <div class="event degree">
+        <span class="dates">2016 – 2020</span>
+        <svg aria-hidden="true"><use href="#degree"/></svg>
+        <div><h3>Bachelor of Energy Economics</h3><small>Shanghai Dianji University</small></div>
+      </div>
+      <details>
+        <summary><span class="dates">Nov 2019 – Dec 2020</span><span>Data Analyst<small>Shanghai Huasi Education Technology</small></span></summary>
+        <p>I combined sales data across channels to compare conversion, revenue per staff hour and progress towards targets. I found that newer sales representatives were less likely to meet their targets.</p>
+      </details>
+      <details>
+        <summary><span class="dates">Apr 2021 – Nov 2022</span><span>Data Analyst<small>Shanghai Fucan Health Consulting Services</small></span></summary>
+        <p>I matched financial statements with schedules and attendance records to investigate why profit fell as revenue grew. Moving to longer sessions over fewer days reduced training costs by <strong>30%</strong>.</p>
+        <p>I tested logistic regression and XGBoost on two years of customer records. Lead conversion rose from <strong>10% to 12%</strong> during the project.</p>
+      </details>
+      <details>
+        <summary><span class="dates">Apr 2023 – Jan 2025</span><span>Data Analyst / Algorithm Engineer<small>Shanghai Yihui Zhichuang Technology</small></span></summary>
+        <p>I used Python to investigate sign-up behaviour and guide a redesign of the registration pop-up. Registrations rose by about <strong>50%</strong> after the change.</p>
+        <p>I defined <strong>30+ KPIs</strong> across departments, set a North Star metric for each of three core teams and replaced Excel reports with FineBI dashboards. I also deployed the article recommender for doctors.</p>
+      </details>
+      <div class="event degree">
+        <span class="dates">Mar 2025 – Present</span>
+        <svg aria-hidden="true"><use href="#degree"/></svg>
+        <div><h3>Master of Artificial Intelligence</h3><small>Monash University · WAM 80/100 · GPA 3.6</small></div>
+      </div>
+      <div class="event project">
+        <span class="dates">2026</span>
+        <div><h3>KnittingMate</h3>
+          <small>Launched a WeChat knitting app that reached 2,000+ users.</small>
+          <a class="project-link" href="https://www.knittingmate.com/" target="_blank" rel="noopener noreferrer">Visit KnittingMate <svg><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="event project">
+        <span class="dates">2026</span>
+        <div><h3>Master’s thesis · Drone signal classification</h3>
+          <small>I studied how a smaller model could recognise drones from radio signals. It used 83.7% fewer parameters and ran 1.84× faster in a desktop CPU forward-pass benchmark.</small>
+          <a class="project-link" href="papers/Drone-RF-Classification.pdf" target="_blank" rel="noopener noreferrer">Read paper · PDF <svg><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="event future">
+        <span class="dates">Feb 2027</span>
+        <div><h3>Expected graduation</h3><small>Master of Artificial Intelligence · Monash University</small></div>
+      </div>
+    </div>
+  </section>
+  <section class="wrap ruled split" id="about">
+    <h2>About me</h2>
+    <div>
+      <p class="bio">I spent over four years analysing healthcare and education services in Shanghai. At Monash University, I’m studying artificial intelligence and building tools that people can use in their everyday work.</p>
+      <p>On KnittingMate, I work on both the assistant and the analytics. Knitters can ask questions about a tricky row in their pattern, and I can see which features they use and how often they return.</p>
+      <div class="tags"><span>SQL</span><span>Python</span><span>Power BI</span><span>FineBI</span><span>PyTorch</span><span>XGBoost</span><span>Vector search</span><span>AI agents</span></div>
+    </div>
+  </section>
+</main>
+<footer id="contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <div class="end">
+      <a href="mailto:annndysong@gmail.com">annndysong@gmail.com <svg><use href="#arrow"/></svg></a>
+      <button class="pill" data-dialog="cvs">Download CV <svg><use href="#download"/></svg></button>
+    </div>
+    <div class="credits"><span>© Yutong Song</span><a href="https://www.linkedin.com/in/andy-dufresne-69a768340/" target="_blank" rel="noopener noreferrer">LinkedIn <svg><use href="#arrow"/></svg></a><a href="#top">Back to top <svg><use href="#down"/></svg></a></div>
+  </div>
+</footer>
+<dialog id="cvs" aria-labelledby="cv-title">
+  <h2 id="cv-title">Download CV</h2>
+  <p>My main CV covers analytics, machine learning and AI agents. The specialist CVs include more technical detail.</p>
+  <div class="files">
+    <a href="cv/Yutong_Song_Data_and_AI.pdf" download>Data &amp; AI <span class="main-label">Main CV</span><svg><use href="#download"/></svg></a>
+    <h3>Specialist CVs</h3>
+    <a href="cv/Yutong_Song_Machine_Learning_Engineer.pdf" download>Machine Learning Engineer <svg><use href="#download"/></svg></a>
+    <a href="cv/Yutong_Song_AI_Agent_Developer.pdf" download>AI Agent Developer <svg><use href="#download"/></svg></a>
+  </div>
+</dialog>
+<dialog id="knitting" aria-labelledby="knitting-title">
+  <div class="context">WeChat Mini Program · 2026</div>
+  <h2 id="knitting-title">KnittingMate</h2>
+  <p>When knitters get stuck on an instruction, the answer often depends on the pattern in front of them. I built an assistant that answers questions using the knitter’s uploaded pattern. They can save answers as project notes and pick up where they left off.</p>
+  <div class="facts"><div><b>2,000+</b>users</div><div><b>≈ CNY 2,000</b>revenue</div></div>
+  <h3>Measuring repeat use</h3>
+  <p>After launching the app in China, I built a dashboard to track active users, feature adoption, payments and refunds. I grouped users by when they joined to compare retention after 1, 7 and 30 days.</p>
+  <a class="project-link" href="https://www.knittingmate.com/" target="_blank" rel="noopener noreferrer">Visit KnittingMate <svg><use href="#arrow"/></svg></a>
+</dialog>
+<dialog id="drone" aria-labelledby="drone-title">
+  <div class="context">Monash University · Master’s thesis · 2026</div>
+  <h2 id="drone-title">Drone signal classification</h2>
+  <p>How small can a model get while still telling drones apart by their radio signals? I converted 454 files into 227 paired signal segments, generated spectrograms and trained a compact CNN–Transformer in PyTorch.</p>
+  <div class="facts"><div><b>83.7%</b>fewer parameters</div><div><b>1.84×</b>faster CPU forward pass</div></div>
+  <p>The model shrank from 1.11 million parameters to 179,676. I timed forward passes on a desktop CPU, excluding preprocessing and data transfer.</p>
+  <h3>Validation</h3>
+  <p>I kept signal segments separate across training and validation. The compact model achieved 89.14% macro F1, compared with 86.87% for the supervised baseline. The gain remains uncertain for unseen operating modes.</p>
+  <p class="byline">Research paper · Dufresne Song · 9 pages</p>
+  <a class="project-link" href="papers/Drone-RF-Classification.pdf" target="_blank" rel="noopener noreferrer">Read paper · PDF <svg><use href="#arrow"/></svg></a>
+</dialog>
+<dialog id="doctor" aria-labelledby="doctor-title">
+  <div class="context">Shanghai Yihui Zhichuang · Jan – Jun 2024</div>
+  <h2 id="doctor-title">Training recommendations for doctors</h2>
+  <p>The business team used to select training articles for each doctor by hand. We defined what made an article relevant and translated those criteria into rules for ranking recommendations.</p>
+  <div class="facts"><div><b>1–2 hours</b>saved each day by the business team</div></div>
+  <h3>From data to deployment</h3>
+  <p>I cleaned the records in Python, investigated outliers and handled class imbalance. I built and deployed a recommender using collaborative filtering and XGBoost, saved the results through an API and tested what appeared in the app. User feedback guided further refinements.</p>
+</dialog>
+</body>
+</html>
