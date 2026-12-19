@@ -139,10 +139,11 @@ dialog h2{font-size:36px;margin-right:18px}
 dialog p{margin-top:16px}
 dialog h3{margin-top:24px;font-size:21px;line-height:1.3}
 .files{margin-top:24px}
-.files a:first-child{padding:17px 16px;color:var(--blue);background:#eff2ff;border:none;border-radius:12px;font-weight:600}
-.files a:first-child:hover{background:#e3e9ff}
+.files a.main-cv{padding:17px 16px;color:var(--blue);background:#eff2ff;border:none;border-radius:12px;font-weight:600}
+.files a.main-cv:hover{background:#e3e9ff}
+.files .main-cv + .main-cv{margin-top:9px}
 .files h3{font-size:14px;letter-spacing:-.02em;color:var(--muted);margin:28px 0 12px}
-.main-label{font-size:12px;font-weight:500;letter-spacing:0;margin:0 auto 0 10px;color:var(--muted)}
+.main-label{font-size:14px;font-weight:500;margin:0 14px 0 auto;color:var(--muted)}
 .files a{padding:20px 0;border-top:1px solid var(--line);font-size:18px;font-weight:500}
 .files svg{color:var(--blue);flex:none}
 .facts{display:flex;gap:28px;padding:20px;background:#f1f4ff;border-radius:13px;margin:22px 0;color:var(--muted);font-size:14px}

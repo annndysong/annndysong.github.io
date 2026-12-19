@@ -6,7 +6,7 @@
   <title>Yutong Song — Data analyst, ML engineer &amp; AI agent developer</title>
   <meta name="description" content="Yutong Song’s portfolio of data analytics, machine learning and AI applications, including KnittingMate, a WeChat app with over 2,000 users.">
   <link rel="icon" href="assets/mark.svg">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=76134008a9">
   <script src="site.js" defer></script>
 </head>
 <body id="top">
@@ -100,13 +100,13 @@
       </details>
       <details>
         <summary><span class="dates">Apr 2021 – Nov 2022</span><span>Data Analyst<small>Shanghai Fucan Health Consulting Services</small></span></summary>
-        <p>I matched financial statements with schedules and attendance records to investigate why profit fell as revenue grew. Moving to longer sessions over fewer days reduced training costs by <strong>30%</strong>.</p>
-        <p>I tested logistic regression and XGBoost on two years of customer records. Lead conversion rose from <strong>10% to 12%</strong> during the project.</p>
+        <p>I compared staffing costs and session use across service centres where revenue grew but profit fell. Managers used my findings to reallocate budgets across three centres, with estimated annual savings of <strong>CNY 2 million</strong>.</p>
+        <p>I used two years of customer records to flag customers at risk of leaving. Sales teams used the list to prioritise renewals. Renewal rates rose by <strong>over 15%</strong> in key regions.</p>
       </details>
       <details>
         <summary><span class="dates">Apr 2023 – Jan 2025</span><span>Data Analyst / Algorithm Engineer<small>Shanghai Yihui Zhichuang Technology</small></span></summary>
         <p>I used Python to investigate sign-up behaviour and guide a redesign of the registration pop-up. Registrations rose by about <strong>50%</strong> after the change.</p>
-        <p>I defined <strong>30+ KPIs</strong> across departments, set a North Star metric for each of three core teams and replaced Excel reports with FineBI dashboards. I also deployed the article recommender for doctors.</p>
+        <p>I designed <strong>30+ KPIs</strong> and worked with managers to choose a North Star metric for each of three teams. I standardised definitions for over 100 metrics and replaced Excel reports with about 30 FineBI reports.</p>
       </details>
       <div class="event degree">
         <span class="dates">Mar 2025 – Present</span>
@@ -154,9 +154,10 @@
 </footer>
 <dialog id="cvs" aria-labelledby="cv-title">
   <h2 id="cv-title">Download CV</h2>
-  <p>My main CV covers analytics, machine learning and AI agents. The specialist CVs include more technical detail.</p>
+  <p>Data analytics, machine learning and AI development</p>
   <div class="files">
-    <a href="cv/Yutong_Song_Data_and_AI.pdf" download>Data &amp; AI <span class="main-label">Main CV</span><svg><use href="#download"/></svg></a>
+    <a class="main-cv" href="cv/Yutong_Song_Data_and_AI.pdf?v=9818e24af5" download="Yutong_Song_CV.pdf" hreflang="en">English CV <span class="main-label">PDF · 3 pages</span><svg><use href="#download"/></svg></a>
+    <a class="main-cv" href="cv/Yutong_Song_CV_ZH.pdf?v=bc55c538b1" download="Yutong_Song_CV_ZH.pdf" lang="zh-CN" hreflang="zh-CN">中文简历 <span class="main-label">PDF · 2 页</span><svg><use href="#download"/></svg></a>
     <h3>Specialist CVs</h3>
     <a href="cv/Yutong_Song_Machine_Learning_Engineer.pdf" download>Machine Learning Engineer <svg><use href="#download"/></svg></a>
     <a href="cv/Yutong_Song_AI_Agent_Developer.pdf" download>AI Agent Developer <svg><use href="#download"/></svg></a>
@@ -183,12 +184,13 @@
   <a class="project-link" href="papers/Drone-RF-Classification.pdf" target="_blank" rel="noopener noreferrer">Read paper · PDF <svg><use href="#arrow"/></svg></a>
 </dialog>
 <dialog id="doctor" aria-labelledby="doctor-title">
-  <div class="context">Shanghai Yihui Zhichuang · Jan – Jun 2024</div>
+  <div class="context">Shanghai Yihui Zhichuang</div>
   <h2 id="doctor-title">Training recommendations for doctors</h2>
   <p>The business team used to select training articles for each doctor by hand. We defined what made an article relevant and translated those criteria into rules for ranking recommendations.</p>
   <div class="facts"><div><b>1–2 hours</b>saved each day by the business team</div></div>
   <h3>From data to deployment</h3>
-  <p>I cleaned the records in Python, investigated outliers and handled class imbalance. I built and deployed a recommender using collaborative filtering and XGBoost, saved the results through an API and tested what appeared in the app. User feedback guided further refinements.</p>
+  <p>I used views, clicks and bookmarks to build a doctor–article interaction matrix. Collaborative filtering produced a shortlist for each doctor. An XGBoost model ranked the articles using doctor attributes and article tags. I connected the model to the app via an API and checked the results with the team.</p>
+  <p>After launch, the article click-through rate rose by <strong>5%</strong> and new-user retention rose by <strong>6.8%</strong>.</p>
 </dialog>
 </body>
 </html>
